@@ -6,7 +6,3 @@
     <img src="./stack.svg" alt="Frontend: HTML, CSS, JavaScript, React, Vue. Systems: C, C++. Databases: SQL, PostgreSQL.">
   </picture>
 </p>
-
-<p align="center">
-  <a href="https://github.com/TokyoMkt?tab=repositories"><strong>View repositories ↗</strong></a>
-</p>
